@@ -1,43 +1,5 @@
 [
  {
-  "id": "2026-11-14_am",
-  "slot": "2026-11-14T10:00:00+05:00",
-  "file": "media/2026-11-14_am.mp4",
-  "mood": "hope",
-  "topic": "umeed (acha waqt aayega)",
-  "scene": "rain",
-  "sound": null,
-  "caption": "Umeed | Roman Urdu shayari — sardi ho ya garmi, har mausam guzar jata hai, mushkil waqt bhi guzar jayega.\nUs dost ko bhejo jo aaj kal acha waqt aane ka intezaar kar raha hai 🌦️\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #umeed #hopequotes #urduquotes",
-  "approved": true,
-  "posted": false,
-  "channel": "metricool_notify",
-  "buffer_id": null,
-  "metricool_id": 427160043,
-  "metricool_uuid": "-426324867667181429",
-  "sent_to_owner": false,
-  "ig_song": null,
-  "permalink": null
- },
- {
-  "id": "2026-11-14_pm",
-  "slot": "2026-11-14T18:00:00+05:00",
-  "file": "media/2026-11-14_pm.mp4",
-  "mood": "sad",
-  "topic": "tanhai / deep (ending with hope)",
-  "scene": "sunset",
-  "sound": null,
-  "caption": "Tanhai | Roman Urdu shayari — koi yaad kare ya na kare, tum kisi ki duaon mein hamesha shamil ho, tum akele nahi ho.\nUs dost ko bhejo jo aaj kal khud ko akela samajhta hai 🤲\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #sadshayari #romanurdu #tanhai #urduquotes",
-  "approved": true,
-  "posted": false,
-  "channel": "metricool_notify",
-  "buffer_id": null,
-  "metricool_id": 427941056,
-  "metricool_uuid": "-3772799036093348270",
-  "sent_to_owner": false,
-  "ig_song": null,
-  "permalink": null
- },
- {
   "id": "2026-11-15_am",
   "slot": "2026-11-15T10:00:00+05:00",
   "file": "media/2026-11-15_am_v2.mp4",
@@ -508,6 +470,19 @@
   "channel": "gmail",
   "gmail_id": "1a22234b7b54df55",
   "sent_to_owner": true,
+  "posted": false,
+  "permalink": null
+ },
+ {
+  "slot": "2026-11-29T10:00:00+05:00",
+  "file": "media/2026-11-29_am.mp4",
+  "mood": "hope",
+  "sound": "Sukoon (feat. Harshitha Krishnan) - Dhruv Goel (suggested)",
+  "caption": "Hosla | Roman Urdu shayari — dobara shuru karna haar nahi, har girne ne tumhein kuch sikhaya hai.\nUs dost ko bhejo jo phir se shuru karne se dar raha hai 💪\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #motivationalshayari #romanurdu #hosla #urduquotes",
+  "approved": true,
+  "channel": "gmail",
+  "gmail_id": null,
+  "sent_to_owner": false,
   "posted": false,
   "permalink": null
  }
