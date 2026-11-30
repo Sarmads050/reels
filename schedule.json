@@ -1,43 +1,5 @@
 [
  {
-  "id": "2026-11-15_am",
-  "slot": "2026-11-15T10:00:00+05:00",
-  "file": "media/2026-11-15_am_v2.mp4",
-  "mood": "hope",
-  "topic": "hosla / himmat",
-  "scene": "mist",
-  "sound": null,
-  "caption": "Hosla | Roman Urdu shayari — bahar se muskurana aur andar se thak jana, yeh bhi ek himmat hai, tum bohat mazboot ho.\nUs dost ko bhejo jo sab ke saamne hamesha 'main theek hoon' kehta hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #sadshayari #romanurdu #hosla #urduquotes",
-  "approved": true,
-  "posted": false,
-  "channel": "metricool_notify",
-  "buffer_id": null,
-  "metricool_id": 428270939,
-  "metricool_uuid": "3627822905636831546",
-  "sent_to_owner": false,
-  "ig_song": null,
-  "permalink": null
- },
- {
-  "id": "2026-11-15_pm",
-  "slot": "2026-11-15T18:00:00+05:00",
-  "file": "media/2026-11-15_pm.mp4",
-  "mood": "hope",
-  "topic": "sab ke saath acha karo",
-  "scene": "city",
-  "sound": null,
-  "caption": "Naiki | Roman Urdu shayari — jo sab ka sahara banta hai, usay bhi kabhi sahare ki zaroorat hoti hai.\nUs dost ko bhejo jo sab ka khayal rakhta hai, aaj tum uska khayal rakho 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #urduquotes #naiki #dostishayari",
-  "approved": true,
-  "posted": false,
-  "channel": "metricool_notify",
-  "buffer_id": null,
-  "metricool_id": 428819787,
-  "metricool_uuid": "7081983508690649588",
-  "sent_to_owner": false,
-  "ig_song": null,
-  "permalink": null
- },
- {
   "id": "2026-11-16_am",
   "slot": "2026-11-16T10:00:00+05:00",
   "file": "media/2026-11-16_am.mp4",
@@ -496,6 +458,18 @@
   "channel": "gmail",
   "gmail_id": "1a2275a9d3291202",
   "sent_to_owner": true,
+  "posted": false,
+  "permalink": null
+ },
+ {
+  "id": "2026-11-30_am",
+  "slot": "2026-11-30T10:00:00+05:00",
+  "file": "media/2026-11-30_am.mp4",
+  "mood": "hope",
+  "sound": "The Simple Life - Dhruv Goel (suggested)",
+  "caption": "Umeed | Roman Urdu shayari — ghar walon ko fikr se bachane wale, tumhari yeh pareshani bhi hamesha nahi rahegi.\nUs dost ko bhejo jo sab kuch akele seh raha hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #motivationalshayari #romanurdu #umeed #urduquotes",
+  "approved": true,
+  "channel": "gmail",
   "posted": false,
   "permalink": null
  }
