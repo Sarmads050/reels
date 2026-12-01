@@ -1,43 +1,5 @@
 [
  {
-  "id": "2026-11-16_am",
-  "slot": "2026-11-16T10:00:00+05:00",
-  "file": "media/2026-11-16_am.mp4",
-  "mood": "hope",
-  "topic": "umeed (mushkil guzar jayegi)",
-  "scene": "sunrise",
-  "sound": null,
-  "caption": "Umeed | Roman Urdu shayari — raat ki fikr aur overthinking ke baad bhi subah aati hai, mushkil waqt hamesha nahi rehta.\nUs dost ko bhejo jo aaj kal raaton ko so nahi pata 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #umeed #hopequotes #urduquotes",
-  "approved": true,
-  "posted": false,
-  "channel": "metricool_notify",
-  "buffer_id": null,
-  "metricool_id": 429013287,
-  "metricool_uuid": "-4494380754212928178",
-  "sent_to_owner": false,
-  "ig_song": null,
-  "permalink": null
- },
- {
-  "id": "2026-11-16_pm",
-  "slot": "2026-11-16T18:00:00+05:00",
-  "file": "media/2026-11-16_pm.mp4",
-  "mood": "romantic",
-  "topic": "mohabbat",
-  "scene": "rain",
-  "sound": null,
-  "caption": "Mohabbat | Roman Urdu shayari — jo bina kahe dil ka haal samajh le, wahi asli mohabbat hai.\nUs ko bhejo jo tumhein bina bataye samajh jata hai 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #lovequotes #mohabbat #urduquotes",
-  "approved": true,
-  "posted": false,
-  "channel": "metricool_notify",
-  "buffer_id": null,
-  "metricool_id": 429957764,
-  "metricool_uuid": "348556331859789545",
-  "sent_to_owner": false,
-  "ig_song": null,
-  "permalink": null
- },
- {
   "id": "2026-11-17_am",
   "slot": "2026-11-17T10:00:00+05:00",
   "file": "media/2026-11-17_am.mp4",
@@ -488,5 +450,19 @@
   "permalink": null,
   "gmail_id": "1a22c815ff0a0ce4",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-01_am",
+  "slot": "2026-12-01T10:00:00+05:00",
+  "file": "media/2026-12-01_am.mp4",
+  "mood": "hope",
+  "topic": "hosla / khud par yaqeen",
+  "scene": "sunrise",
+  "sound": "Guitar Peace - Lance Taber (suggested)",
+  "caption": "Hosla | Roman Urdu shayari — khud par shak karne wale, tumhari har chhoti koshish bhi maayne rakhti hai.\nUs dost ko bhejo jo khud ko kam samajhta hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #hosla #motivationalshayari #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
