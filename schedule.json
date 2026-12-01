@@ -466,5 +466,19 @@
   "channel": "gmail",
   "gmail_id": "1a22fef4f81b2b4a",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-01_pm",
+  "slot": "2026-12-01T18:00:00+05:00",
+  "file": "media/2026-12-01_pm.mp4",
+  "mood": "sad",
+  "topic": "reality / self-respect (positive turn)",
+  "scene": "rain",
+  "sound": "The Nature Of Memories - Dhruv Goel (suggested)",
+  "caption": "Apni Baat | Roman Urdu shayari — dil mein dabi baatein bojh ban jaati hain, apni awaaz ki qadar karo.\nUs dost ko bhejo jo apni baat keh nahi paata 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #deepshayari #selfrespect #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]

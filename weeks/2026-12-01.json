@@ -7,5 +7,14 @@
   "line2": "Apne saath itni sakhti mat karo. Tum kaafi ho.",
   "mood": "hope",
   "topic": "hosla / khud par yaqeen"
+ },
+ {
+  "id": "2026-12-01_pm",
+  "scene": "rain",
+  "label": "APNI BAAT",
+  "line1": "Apni baat kehne se pehle darr jaate ho na?",
+  "line2": "Tumhari baat bhi zaroori hai. Aaram se, par keh do.",
+  "mood": "sad",
+  "topic": "reality / self-respect (positive turn)"
  }
 ]
