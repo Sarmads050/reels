@@ -1,43 +1,5 @@
 [
  {
-  "id": "2026-11-17_am",
-  "slot": "2026-11-17T10:00:00+05:00",
-  "file": "media/2026-11-17_am.mp4",
-  "mood": "hope",
-  "topic": "hosla / khud par yaqeen",
-  "scene": "road",
-  "sound": null,
-  "caption": "Hosla | Roman Urdu shayari — jo chup chap khud ko sambhal leta hai, wahi sab se mazboot hota hai.\nUs dost ko bhejo jo andar se toot kar bhi muskurata hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #hoslashayari #motivationalquotes #urduquotes",
-  "approved": true,
-  "posted": false,
-  "channel": "metricool_notify",
-  "buffer_id": null,
-  "metricool_id": 430277019,
-  "metricool_uuid": "4100816368439280625",
-  "sent_to_owner": false,
-  "ig_song": null,
-  "permalink": null
- },
- {
-  "id": "2026-11-17_pm",
-  "slot": "2026-11-17T18:00:00+05:00",
-  "file": "media/2026-11-17_pm.mp4",
-  "mood": "sad",
-  "topic": "reality / self-respect (positive turn)",
-  "scene": "mist",
-  "sound": null,
-  "caption": "Izzat | Roman Urdu shayari — sab ko maaf karna achi baat hai, par khud ko har baar chhota mat karo, self-respect bhi zaroori hai.\nUs dost ko bhejo jo har dard par \"koi baat nahi\" keh deta hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #selfrespectquotes #sadshayari #urduquotes",
-  "approved": true,
-  "posted": false,
-  "channel": "metricool_notify",
-  "buffer_id": null,
-  "metricool_id": 431345123,
-  "metricool_uuid": "-7729453205183184042",
-  "sent_to_owner": false,
-  "ig_song": null,
-  "permalink": null
- },
- {
   "id": "2026-11-18_am",
   "slot": "2026-11-18T10:00:00+05:00",
   "file": "media/2026-11-18_am.mp4",
@@ -495,6 +457,8 @@
   "approved": true,
   "posted": false,
   "permalink": null,
-  "channel": "gmail"
+  "channel": "gmail",
+  "gmail_id": "1a235163618bbd0f",
+  "sent_to_owner": true
  }
 ]
