@@ -473,6 +473,8 @@
     "approved": true,
     "posted": false,
     "permalink": null,
-    "channel": "gmail"
+    "channel": "gmail",
+    "gmail_id": "1a236cd3b5736502",
+    "sent_to_owner": true
   }
 ]
