@@ -454,5 +454,19 @@
     "channel": "gmail",
     "gmail_id": "1a23a3b8d9d02952",
     "sent_to_owner": true
+  },
+  {
+    "id": "2026-12-03_pm",
+    "slot": "2026-12-03T18:00:00+05:00",
+    "file": "media/2026-12-03_pm.mp4",
+    "mood": "hope",
+    "topic": "maa / family",
+    "scene": "sunset",
+    "sound": "The Simple Life - Dhruv Goel (suggested)",
+    "caption": "Maa | Roman Urdu shayari — maa apni bhookh chhupa kar bachon ka pait bharti rahi, uski qadar aaj hi karo.\nYeh reel apne behan bhai ko bhejo jo maa se bohat pyaar karta hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #urduquotes #maa #maakapyaar",
+    "approved": true,
+    "posted": false,
+    "permalink": null,
+    "channel": "gmail"
   }
 ]

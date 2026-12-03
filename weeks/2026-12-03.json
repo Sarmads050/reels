@@ -7,5 +7,14 @@
   "line2": "Yeh sirf thakan bol rahi hai. Tumhare ache din abhi baaki hain.",
   "mood": "hope",
   "topic": "umeed / na-umeed mat ho"
+ },
+ {
+  "id": "2026-12-03_pm",
+  "scene": "sunset",
+  "label": "MAA",
+  "line1": "\"Mujhe bhookh nahi, tum kha lo.\"",
+  "line2": "Maa ka yeh bahana pyaar tha. Aaj pehle usay khilao.",
+  "mood": "hope",
+  "topic": "maa / family"
  }
 ]
