@@ -448,5 +448,19 @@
     "channel": "gmail",
     "gmail_id": "1a23f622a7f8bcf9",
     "sent_to_owner": true
+  },
+  {
+    "id": "2026-12-04_pm",
+    "slot": "2026-12-04T18:00:00+05:00",
+    "file": "media/2026-12-04_pm.mp4",
+    "mood": "hope",
+    "topic": "hosla / himmat",
+    "scene": "city",
+    "sound": "The Simple Life - Dhruv Goel (suggested)",
+    "caption": "Hosla | Roman Urdu shayari — ghar ki zimmedari uthane wale, thak jana kamzori nahi, tumhari himmat abhi bhi tumhare saath hai.\nUsay bhejo jo ghar mein sab ka sahara hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #hosla #himmat #urduquotes",
+    "approved": true,
+    "posted": false,
+    "permalink": null,
+    "channel": "gmail"
   }
 ]
