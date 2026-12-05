@@ -442,5 +442,19 @@
     "channel": "gmail",
     "gmail_id": "1a2448868d11ebdb",
     "sent_to_owner": true
+  },
+  {
+    "id": "2026-12-05_pm",
+    "slot": "2026-12-05T18:00:00+05:00",
+    "file": "media/2026-12-05_pm.mp4",
+    "mood": "sad",
+    "topic": "tanhai / deep (ending with hope)",
+    "scene": "sunset",
+    "sound": "Rainy Sunday - Nick Gallant (suggested)",
+    "caption": "Tanhai | Roman Urdu shayari — khushi ki baat ho aur sunane wala koi na ho, to bhi akelapan hamesha nahi rehta.\nJis ki khushi mein tum khush hote ho, usay yeh reel bhej do 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #sadshayari #romanurdu #tanhai #urduquotes",
+    "approved": true,
+    "posted": false,
+    "permalink": null,
+    "channel": "gmail"
   }
 ]
