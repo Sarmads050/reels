@@ -1,3 +1,20 @@
 [
- {"id":"2026-12-06_am","scene":"rain","label":"HOSLA","line1":"Raat ko ro kar bhi, subah phir uth jaate ho na?","line2":"Yahi asli himmat hai. Tum jitna sochte ho, usse zyada mazboot ho.","mood":"hope","topic":"hosla / himmat"}
+ {
+  "id": "2026-12-06_am",
+  "scene": "rain",
+  "label": "HOSLA",
+  "line1": "Raat ko ro kar bhi, subah phir uth jaate ho na?",
+  "line2": "Yahi asli himmat hai. Tum jitna sochte ho, usse zyada mazboot ho.",
+  "mood": "hope",
+  "topic": "hosla / himmat"
+ },
+ {
+  "id": "2026-12-06_pm",
+  "scene": "road",
+  "label": "NAIKI",
+  "line1": "Kabhi kisi ki narm baat se din ban gaya tha na?",
+  "line2": "Aaj kisi aur ko wohi narmi de do. Tumhara kuch nahi jayega.",
+  "mood": "hope",
+  "topic": "sab ke saath acha karo"
+ }
 ]
