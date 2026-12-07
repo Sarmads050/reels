@@ -7,5 +7,14 @@
   "line2": "Main samajhta hoon. Rukna mat, yeh mushkil waqt guzar jayega.",
   "mood": "hope",
   "topic": "umeed (mushkil guzar jayegi)"
+ },
+ {
+  "id": "2026-12-07_pm",
+  "scene": "rain",
+  "label": "MOHABBAT",
+  "line1": "Jise sab se zyada chahte ho, usi se keh nahi paate na?",
+  "line2": "Keh do. Shayad woh bhi isi intezaar mein hai.",
+  "mood": "romantic",
+  "topic": "mohabbat"
  }
 ]

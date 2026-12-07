@@ -426,5 +426,20 @@
   "channel": "gmail",
   "gmail_id": "1a24ed55eb9bf212",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-07_pm",
+  "slot": "2026-12-07T18:00:00+05:00",
+  "file": "media/2026-12-07_pm.mp4",
+  "mood": "romantic",
+  "topic": "mohabbat",
+  "scene": "rain",
+  "sound": "Tum Se Hi - slowed (suggested, slow romantic)",
+  "caption": "Mohabbat | Roman Urdu shayari — dil ki baat us se keh do jise sab se zyada chahte ho, shayad woh bhi intezaar mein hai.\nJise yaad karte ho, usay yeh reel bhej do 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #mohabbat #lovequotes #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail",
+  "sent_to_owner": false
  }
 ]
