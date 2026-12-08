@@ -1,45 +1,5 @@
 [
  {
-  "id": "2026-11-23_am",
-  "slot": "2026-11-23T10:00:00+05:00",
-  "file": "media/2026-11-23_am.mp4",
-  "mood": "hope",
-  "topic": "umeed (mushkil guzar jayegi)",
-  "scene": "mist",
-  "sound": null,
-  "caption": "Umeed | Roman Urdu shayari — har mushkil waqt guzar jata hai, yeh bura waqt bhi guzar jayega, bas hosla rakho.\nUs dost ko bhejo jo aaj kal bohat mushkil waqt se guzar raha hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #umeed #urduquotes #sadshayari",
-  "approved": true,
-  "channel": "gmail",
-  "buffer_id": null,
-  "sent_to_owner": true,
-  "ig_song": "Guitar Peace - Lance Taber (suggested)",
-  "metricool_id": null,
-  "metricool_uuid": null,
-  "posted": false,
-  "permalink": null,
-  "gmail_id": "1a206bc11bcc8117"
- },
- {
-  "id": "2026-11-23_pm",
-  "slot": "2026-11-23T18:00:00+05:00",
-  "file": "media/2026-11-23_pm.mp4",
-  "mood": "romantic",
-  "topic": "mohabbat",
-  "scene": "city",
-  "sound": null,
-  "caption": "Mohabbat | Roman Urdu shayari — thake hue din ka sab se pyara sukoon, us ek insaan se do baatein.\nJis se baat karke sab theek lagta hai, usay yeh reel bhej do 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #lovequotes #mohabbat #urduquotes",
-  "approved": true,
-  "channel": "gmail",
-  "buffer_id": null,
-  "sent_to_owner": true,
-  "ig_song": "Sukoon (feat. Harshitha Krishnan) (suggested)",
-  "metricool_id": null,
-  "metricool_uuid": null,
-  "posted": false,
-  "permalink": null,
-  "gmail_id": "1a2087437614a365"
- },
- {
   "slot": "2026-11-24T10:00:00+05:00",
   "file": "media/2026-11-24_am.mp4",
   "mood": "hope",
@@ -442,5 +402,19 @@
   "channel": "gmail",
   "sent_to_owner": true,
   "gmail_id": "1a2508e0d66287f2"
+ },
+ {
+  "id": "2026-12-08_am",
+  "slot": "2026-12-08T10:00:00+05:00",
+  "file": "media/2026-12-08_am.mp4",
+  "mood": "hope",
+  "topic": "hosla / khud par yaqeen",
+  "scene": "sunrise",
+  "sound": "Guitar Peace - Lance Taber (suggested)",
+  "caption": "Hosla | Roman Urdu shayari — baar baar inkaar sun kar dil toot-ta hai, par tumhari mehnat ki qadar zaroor hogi.\nJo aaj kal koshish karte karte thak gaya hai, usay yeh reel bhej do 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #hosla #himmat #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
