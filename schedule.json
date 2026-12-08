@@ -418,5 +418,19 @@
   "channel": "gmail",
   "gmail_id": "1a253fbef9d27c74",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-08_pm",
+  "slot": "2026-12-08T18:00:00+05:00",
+  "file": "media/2026-12-08_pm.mp4",
+  "mood": "sad",
+  "topic": "reality / self-respect",
+  "scene": "mist",
+  "sound": "Rainy Sunday - Nick Gallant (suggested)",
+  "caption": "Izzat | Roman Urdu shayari — rishte bachate bachate apni self respect mat bhoolna, tum bhi qadar ke haqdaar ho.\nJo har baar khud hi jhuk jata hai, usay yeh reel bhej do 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #sadshayari #selfrespect #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
