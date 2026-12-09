@@ -1,36 +1,5 @@
 [
  {
-  "slot": "2026-11-24T10:00:00+05:00",
-  "file": "media/2026-11-24_am.mp4",
-  "mood": "hope",
-  "topic": "hosla / khud par yaqeen",
-  "sound": null,
-  "caption": "Hosla | Roman Urdu shayari — apni race khud ki hai, kisi se peeche nahi ho, bas apne waqt ka intezaar karo.\nUs dost ko bhejo jo khud ko sab se peeche samajhta hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #hoslashayari #motivationalquotes #urduquotes",
-  "approved": true,
-  "channel": "gmail",
-  "gmail_id": "1a20be2916141dd7",
-  "buffer_id": null,
-  "sent_to_owner": true,
-  "ig_song": "The Simple Life (Dhruv Goel) (suggested)",
-  "posted": false,
-  "permalink": null
- },
- {
-  "slot": "2026-11-24T18:00:00+05:00",
-  "file": "media/2026-11-24_pm.mp4",
-  "mood": "sad",
-  "topic": "reality / self-respect (positive turn)",
-  "sound": null,
-  "caption": "Izzat | Roman Urdu shayari — jo sirf zaroorat mein yaad karein, unke liye bhi acha dil rakho, par apni qeemat kabhi kam mat samjho.\nUs dost ko bhejo jo sab ke liye hamesha haazir rehta hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #sadshayari #selfrespect #urduquotes",
-  "approved": true,
-  "channel": "gmail",
-  "gmail_id": "1a20d9a7be3036c9",
-  "sent_to_owner": true,
-  "ig_song": "Piano For A Fallen World (Brent Bourgeois) (suggested)",
-  "posted": false,
-  "permalink": null
- },
- {
   "slot": "2026-11-25T10:00:00+05:00",
   "file": "media/2026-11-25_am.mp4",
   "mood": "spiritual",
@@ -434,5 +403,20 @@
   "channel": "gmail",
   "gmail_id": "1a255b3a1aa4f930",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-09_am",
+  "slot": "2026-12-09T10:00:00+05:00",
+  "file": "media/2026-12-09_am.mp4",
+  "mood": "hope",
+  "topic": "sabr (achha waqt aayega)",
+  "scene": "sunset",
+  "sound": "Peaceful Piano (suggested, slow)",
+  "caption": "Sabr | Roman Urdu shayari — intezaar lamba ho to bhi himmat mat haro, tumhara acha waqt aane wala hai.\nJo aaj kal intezaar karte karte thak gaya hai, usay yeh reel bhej do 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #sabr #achawaqt #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail",
+  "sent_to_owner": false
  }
 ]
