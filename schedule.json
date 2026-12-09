@@ -432,6 +432,7 @@
   "posted": false,
   "permalink": null,
   "channel": "gmail",
-  "sent_to_owner": false
+  "sent_to_owner": true,
+  "gmail_id": "1a25ad9d286a612d"
  }
 ]
