@@ -7,5 +7,14 @@
   "line2": "Dair hai, andher nahi. Tumhara acha waqt raste mein hai.",
   "mood": "hope",
   "topic": "sabr (achha waqt aayega)"
+ },
+ {
+  "id": "2026-12-09_pm",
+  "scene": "city",
+  "label": "NARMI",
+  "line1": "Sab ko sambhalne wale ko kaun poochta hai?",
+  "line2": "Aaj tum poocho, \"tum theek ho?\" Kisi ki raat asaan hogi.",
+  "mood": "hope",
+  "topic": "sab ke saath acha karo"
  }
 ]
