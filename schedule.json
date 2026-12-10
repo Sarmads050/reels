@@ -449,5 +449,20 @@
   "channel": "gmail",
   "sent_to_owner": true,
   "gmail_id": "1a25e480de7abc43"
+ },
+ {
+  "slot": "2026-12-10T18:00:00+05:00",
+  "file": "media/2026-12-10_pm.mp4",
+  "mood": "hope",
+  "topic": "dosti",
+  "scene": "mist",
+  "sound": "Sukoon (feat. Harshitha Krishnan) - Dhruv Goel (suggested, slow)",
+  "caption": "Dosti | Roman Urdu shayari — purane dost se baat band ho gayi ho to bhi rishta khatam nahi hota, bas ek \"kaise ho?\" se dosti phir zinda ho jati hai.\nUs purane dost ko yeh reel bhej do jise tum yaad karte ho 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #dosti #yaarana #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail",
+  "sent_to_owner": false,
+  "gmail_id": null
  }
 ]
