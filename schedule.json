@@ -464,5 +464,21 @@
   "channel": "gmail",
   "sent_to_owner": true,
   "gmail_id": "1a260008ef945f8c"
+ },
+ {
+  "slot": "2026-12-11T10:00:00+05:00",
+  "file": "media/2026-12-11_am.mp4",
+  "mood": "spiritual",
+  "topic": "Juma dua",
+  "scene": "sunset",
+  "label": "JUMA DUA",
+  "sound": "Prayers - Dhruv Goel (suggested, slow)",
+  "caption": "Juma Dua | Roman Urdu shayari — jo muskura kar apna dard chhupa lete hain, aaj Juma ke din un ke dil ke sukoon ke liye ek dua.\nJo sab ke saamne hans kar sab sambhal leta hai, usay yeh reel bhej do 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #jumadua #jumamubarak #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail",
+  "sent_to_owner": false,
+  "gmail_id": null
  }
 ]
