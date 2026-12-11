@@ -480,5 +480,19 @@
   "channel": "gmail",
   "sent_to_owner": true,
   "gmail_id": "1a26371ce697416f"
+ },
+ {
+  "id": "2026-12-11_pm",
+  "slot": "2026-12-11T18:00:00+05:00",
+  "file": "media/2026-12-11_pm.mp4",
+  "mood": "hope",
+  "topic": "hosla / himmat",
+  "scene": "road",
+  "sound": "Kho Gaye Hum Kahan (slowed) - Prateek Kuhad (suggested)",
+  "caption": "Hosla | Roman Urdu shayari — jo chup chap sab seh kar bhi har roz phir se koshish karta hai, woh sach mein bahadur hai.\nUs dost ko bhejo jo sab akele seh raha hai 💪\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #hosla #himmat #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
