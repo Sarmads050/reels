@@ -1,74 +1,5 @@
 [
  {
-  "slot": "2026-11-25T10:00:00+05:00",
-  "file": "media/2026-11-25_am.mp4",
-  "mood": "spiritual",
-  "topic": "sabr (achha waqt aayega)",
-  "sound": null,
-  "caption": "Sabr | Roman Urdu shayari — dua karte karte thak gaye ho to bhi umeed mat chhodo, acha waqt zaroor aayega.\nUs dost ko bhejo jo bohat dino se kisi dua ke poora hone ka intezaar kar raha hai 🤲\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #sabr #duashayari #urduquotes",
-  "approved": true,
-  "channel": "gmail",
-  "gmail_id": "1a211093382f4432",
-  "sent_to_owner": true,
-  "ig_song": "Prayers (suggested)",
-  "posted": false,
-  "permalink": null
- },
- {
-  "slot": "2026-11-25T18:00:00+05:00",
-  "file": "media/2026-11-25_pm.mp4",
-  "mood": "hope",
-  "topic": "sab ke saath acha karo",
-  "sound": null,
-  "caption": "Naiki | Roman Urdu shayari — ghar ka woh khamosh insaan jo sab kuch chup chaap seh leta hai, aaj usay pyaar aur waqt do.\nUs apne ko bhejo jo kam bolta hai par sab se zyada khayal rakhta hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #naiki #familyshayari #urduquotes",
-  "approved": true,
-  "channel": "gmail",
-  "gmail_id": "1a212c11d9d348c2",
-  "sent_to_owner": true,
-  "ig_song": "Guitar Peace - Lance Taber (suggested)",
-  "posted": false,
-  "permalink": null
- },
- {
-  "slot": "2026-11-26T10:00:00+05:00",
-  "file": "media/2026-11-26_am.mp4",
-  "mood": "hope",
-  "sound": "Sukoon (feat. Harshitha Krishnan) - Dhruv Goel",
-  "caption": "Umeed | Roman Urdu shayari — jab lage sab kuch sirf tumhare saath hi ho raha hai, yaad rakhna yeh waqt bhi guzar jayega.\nUs dost ko bhejo jo aaj kal chup chup sa hai 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #umeed #hopequotes #urduquotes",
-  "approved": true,
-  "channel": "gmail",
-  "gmail_id": "1a2162f94334618e",
-  "sent_to_owner": true,
-  "posted": false,
-  "permalink": null
- },
- {
-  "slot": "2026-11-27T10:00:00+05:00",
-  "file": "media/2026-11-27_am.mp4",
-  "mood": "spiritual",
-  "sound": "Prayers (suggested)",
-  "caption": "Dua | Roman Urdu shayari — Juma ki dua un sab ke liye jo ghar ki zimmedariyan chup chap utha rahe hain, abbu, ammi, bade bhai behen.\nUs insaan ko bhejo jo sab ka bojh uthata hai par kabhi shikayat nahi karta 🤲\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #jumadua #jumamubarak #urduquotes",
-  "approved": true,
-  "channel": "gmail",
-  "gmail_id": "1a21b562590989f7",
-  "sent_to_owner": true,
-  "posted": false,
-  "permalink": null
- },
- {
-  "slot": "2026-11-27T18:00:00+05:00",
-  "file": "media/2026-11-27_pm.mp4",
-  "mood": "hope",
-  "sound": "Guitar Peace - Lance Taber (suggested)",
-  "caption": "Hosla | Roman Urdu shayari — har baar gir kar khud uthne wale, tum apni soch se kahin zyada mazboot ho.\nUs dost ko bhejo jo sab akele sambhal raha hai 💪\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #hosla #motivationalquotes #urduquotes",
-  "approved": true,
-  "channel": "gmail",
-  "gmail_id": "1a21d0d79821c2b6",
-  "sent_to_owner": true,
-  "posted": false,
-  "permalink": null
- },
- {
   "slot": "2026-11-28T10:00:00+05:00",
   "file": "media/2026-11-28_am.mp4",
   "mood": "hope",
@@ -496,5 +427,19 @@
   "channel": "gmail",
   "gmail_id": "1a2652909a99033c",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-12_am",
+  "slot": "2026-12-12T10:00:00+05:00",
+  "file": "media/2026-12-12_am.mp4",
+  "mood": "hope",
+  "topic": "umeed (acha waqt aayega)",
+  "scene": "sunrise",
+  "sound": "Kho Gaye Hum Kahan (slowed) - Prateek Kuhad (suggested)",
+  "caption": "Umeed | Roman Urdu shayari — sabr ka phal der se sahi, par acha waqt zaroor aata hai.\nJise yaad karte ho, usay yeh reel bhej do 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #umeed #sabr #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
