@@ -1,31 +1,5 @@
 [
  {
-  "slot": "2026-11-28T10:00:00+05:00",
-  "file": "media/2026-11-28_am.mp4",
-  "mood": "hope",
-  "sound": "The Simple Life - Dhruv Goel (suggested)",
-  "caption": "Umeed | Roman Urdu shayari — sab ke saamne theek rehne wale thake dil ke liye, yeh mushkil din bhi guzar jayenge.\nUs dost ko bhejo jo hamesha kehta hai \"main theek hoon\" 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #umeed #hopequotes #urduquotes",
-  "approved": true,
-  "channel": "gmail",
-  "gmail_id": "1a2207c277d04fd3",
-  "sent_to_owner": true,
-  "posted": false,
-  "permalink": null
- },
- {
-  "slot": "2026-11-28T18:00:00+05:00",
-  "file": "media/2026-11-28_pm.mp4",
-  "mood": "sad",
-  "sound": "Rainy Sunday - Nick Gallant (suggested)",
-  "caption": "Tanhai | Roman Urdu shayari — raaton ko overthinking karne wale, tum akele nahi ho, subah zaroor aayegi.\nUs dost ko bhejo jo raat bhar jaagta rehta hai 🌙\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #sadshayari #romanurdu #tanhai #urduquotes",
-  "approved": true,
-  "channel": "gmail",
-  "gmail_id": "1a22234b7b54df55",
-  "sent_to_owner": true,
-  "posted": false,
-  "permalink": null
- },
- {
   "slot": "2026-11-29T10:00:00+05:00",
   "file": "media/2026-11-29_am.mp4",
   "mood": "hope",
@@ -460,5 +434,20 @@
   "channel": "gmail",
   "gmail_id": "1a26a4e1f652e1a5",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-13_am",
+  "slot": "2026-12-13T10:00:00+05:00",
+  "file": "media/2026-12-13_am.mp4",
+  "mood": "hope",
+  "topic": "hosla / himmat",
+  "scene": "city",
+  "label": "HOSLA",
+  "sound": "Kho Gaye Hum Kahan (slowed) - Prateek Kuhad (suggested, slow)",
+  "caption": "Hosla | Roman Urdu shayari — jo sab ke liye mazboot bante bante andar se thak gaye hain, unke liye: thakna kamzori nahi, bas thoda ruk kar saans lo.\nUs dost ko bhejo jo sab ka sahara hai aur khud thak gaya hai 💪\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #hosla #himmat #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
