@@ -7,5 +7,14 @@
   "line2": "Main samajhta hoon. Yeh waqt bhi guzar jayega, bas aaj ka din nikaal lo.",
   "mood": "hope",
   "topic": "umeed (mushkil guzar jayegi)"
+ },
+ {
+  "id": "2026-12-14_pm",
+  "scene": "mist",
+  "label": "MOHABBAT",
+  "line1": "Jo tumhari khamoshi bhi samajh le,",
+  "line2": "usay sambhal kar rakhna, aise log kam milte hain.",
+  "mood": "romantic",
+  "topic": "mohabbat"
  }
 ]
