@@ -493,5 +493,21 @@
   "channel": "gmail",
   "gmail_id": "1a2780b2d95410c6",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-15_pm",
+  "slot": "2026-12-15T18:00:00+05:00",
+  "file": "media/2026-12-15_pm.mp4",
+  "mood": "hope",
+  "topic": "reality / self-respect",
+  "scene": "sunset",
+  "label": "SELF-RESPECT",
+  "sound": "Sukoon - Dhruv Goel (suggested, slow)",
+  "caption": "Self-respect | Roman Urdu shayari — jo sab ke kaam aata hai aur shukriya sunne ko tarasta hai, usay yaad dilao: tumhari qadar hai.\nUs dost ko bhejo jo sab ke liye maujood rehta hai 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #urduquotes #selfrespect #hosla",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail",
+  "sent_to_owner": false
  }
 ]
