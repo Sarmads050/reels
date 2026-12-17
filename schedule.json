@@ -1,37 +1,5 @@
 [
  {
-  "id": "2026-12-02_am",
-  "slot": "2026-12-02T10:00:00+05:00",
-  "file": "media/2026-12-02_am.mp4",
-  "mood": "spiritual",
-  "topic": "sabr (achha waqt aayega)",
-  "scene": "mist",
-  "sound": "The Nature Of Memories - Dhruv Goel (suggested)",
-  "caption": "Sabr | Roman Urdu shayari — sabr karte karte thak gaye ho to thak jana theek hai, bas ruko mat, acha waqt aayega.\nUs dost ko bhejo jo sabr karte karte thak gaya hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #sabr #sabrshayari #urduquotes",
-  "approved": true,
-  "posted": false,
-  "permalink": null,
-  "channel": "gmail",
-  "gmail_id": "1a235163618bbd0f",
-  "sent_to_owner": true
- },
- {
-  "id": "2026-12-02_pm",
-  "slot": "2026-12-02T18:00:00+05:00",
-  "file": "media/2026-12-02_pm.mp4",
-  "mood": "hope",
-  "topic": "sab ke saath acha karo",
-  "scene": "rain",
-  "sound": "The Nature Of Memories - Dhruv Goel (suggested)",
-  "caption": "Naiki | Roman Urdu shayari — kabhi kabhi ek narm baat kisi ka poora din bacha leti hai.\nUs dost ko bhejo jo sab ke saath acha hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #urduquotes #kindness #acchibaatein",
-  "approved": true,
-  "posted": false,
-  "permalink": null,
-  "channel": "gmail",
-  "gmail_id": "1a236cd3b5736502",
-  "sent_to_owner": true
- },
- {
   "id": "2026-12-03_am",
   "slot": "2026-12-03T10:00:00+05:00",
   "file": "media/2026-12-03_am.mp4",
@@ -484,5 +452,20 @@
   "channel": "gmail",
   "gmail_id": "1a27ee77d8d9ca52",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-17_am",
+  "slot": "2026-12-17T10:00:00+05:00",
+  "file": "media/2026-12-17_am.mp4",
+  "mood": "hope",
+  "topic": "umeed / na-umeed mat ho",
+  "scene": "road",
+  "label": "UMEED",
+  "sound": "Sukoon - Dhruv Goel (suggested, slow)",
+  "caption": "Umeed | Roman Urdu shayari — agar muddat se dil se nahi hanse, to udaas mat hona, khushi ke din phir bhi aate hain.\nUs dost ko bhejo jis ki hansi tumhein yaad aati hai 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #urduquotes #umeed #hosla",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
