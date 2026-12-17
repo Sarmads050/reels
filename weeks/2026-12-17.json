@@ -7,5 +7,14 @@
   "line2": "Na-umeed mat ho. Tumhari woh hansi zaroor laut kar aayegi.",
   "mood": "hope",
   "topic": "umeed / na-umeed mat ho"
+ },
+ {
+  "id": "2026-12-17_pm",
+  "scene": "city",
+  "label": "MAA",
+  "line1": "Ammi se phir keh diya, \"main theek hoon\"?",
+  "line2": "Maa awaaz se samajh jaati hai. Aaj dil ki baat keh do, halke ho jaoge.",
+  "mood": "hope",
+  "topic": "maa / family"
  }
 ]
