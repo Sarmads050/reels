@@ -471,5 +471,22 @@
   "channel": "gmail",
   "gmail_id": "1a2877f1a0d84627",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-18_pm",
+  "slot": "2026-12-18T18:00:00+05:00",
+  "file": "media/2026-12-18_pm.mp4",
+  "mood": "hope",
+  "topic": "hosla / himmat",
+  "scene": "rain",
+  "label": "HOSLA",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Hosla | Roman Urdu shayari — haar maanne ka dil kare, phir bhi uth jana hi asli himmat hai, kal ka din halka hoga.\nUs dost ko bhejo jo aaj bhi himmat kar ke utha hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #hosla #motivationalquotes #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail",
+  "gmail_id": null,
+  "sent_to_owner": false
  }
 ]

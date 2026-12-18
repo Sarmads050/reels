@@ -1,1 +1,20 @@
-[{"id": "2026-12-18_am", "scene": "sunrise", "label": "JUMA DUA", "line1": "Ya Allah, jo ghar ka bojh chup chap uthate hain,", "line2": "unke thake kandhon ko aaj sukoon de. Ameen.", "mood": "spiritual", "topic": "Juma dua"}]
+[
+ {
+  "id": "2026-12-18_am",
+  "scene": "sunrise",
+  "label": "JUMA DUA",
+  "line1": "Ya Allah, jo ghar ka bojh chup chap uthate hain,",
+  "line2": "unke thake kandhon ko aaj sukoon de. Ameen.",
+  "mood": "spiritual",
+  "topic": "Juma dua"
+ },
+ {
+  "id": "2026-12-18_pm",
+  "scene": "rain",
+  "label": "HOSLA",
+  "line1": "Haar maanne ka dil tha, phir bhi aaj uth gaye na?",
+  "line2": "Yahi himmat hai. Kal ka din is se halka hoga.",
+  "mood": "hope",
+  "topic": "hosla / himmat"
+ }
+]
