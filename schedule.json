@@ -488,5 +488,20 @@
   "channel": "gmail",
   "gmail_id": "1a289345fecee4f1",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-19_am",
+  "slot": "2026-12-19T10:00:00+05:00",
+  "file": "media/2026-12-19_am.mp4",
+  "mood": "hope",
+  "topic": "umeed (acha waqt aayega)",
+  "scene": "sunset",
+  "label": "UMEED",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Umeed | Roman Urdu shayari — raat lambi ho to bhi subah zaroor aati hai, tumhara acha waqt bhi aayega.\nJise yaad karte ho, usay yeh reel bhej do 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #umeed #motivationalquotes #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
