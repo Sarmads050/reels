@@ -475,5 +475,20 @@
   "channel": "gmail",
   "gmail_id": "1a291cb0fe47b545",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-20_pm",
+  "slot": "2026-12-20T18:00:00+05:00",
+  "file": "media/2026-12-20_pm.mp4",
+  "mood": "hope",
+  "topic": "sab ke saath acha karo",
+  "scene": "road",
+  "label": "NEKI",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Neki | Roman Urdu shayari — jisne mushkil mein haath thama, aaj usay shukriya keh do, yahi asli naiki hai.\nJis ne aapka saath diya, usay yeh reel bhejo 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #neki #urduquotes #hopequotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]

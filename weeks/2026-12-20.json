@@ -7,5 +7,14 @@
   "line2": "Dar ke saath chalna hi himmat hai. Tum kar loge.",
   "mood": "hope",
   "topic": "hosla / himmat"
+ },
+ {
+  "id": "2026-12-20_pm",
+  "scene": "road",
+  "label": "NEKI",
+  "line1": "Jisne mushkil mein tumhara haath thama tha, yaad hai na?",
+  "line2": "Aaj usay ek message kar do: \"Shukriya, tum meri zindagi mein ho.\"",
+  "mood": "hope",
+  "topic": "sab ke saath acha karo"
  }
 ]
