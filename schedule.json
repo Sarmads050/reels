@@ -492,5 +492,20 @@
   "channel": "gmail",
   "gmail_id": "1a293818aa1b4b77",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-21_am",
+  "slot": "2026-12-21T10:00:00+05:00",
+  "file": "media/2026-12-21_am.mp4",
+  "mood": "hope",
+  "topic": "umeed (mushkil guzar jayegi)",
+  "scene": "sunrise",
+  "label": "UMEED",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Umeed | Roman Urdu shayari — subah ki fikar bhaari lage to yaad rakho, mushkil waqt guzar jata hai, tum akele nahi ho.\nUs dost ko bhejo jise aaj yeh sunne ki zaroorat hai 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #umeed #motivationalquotes #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
