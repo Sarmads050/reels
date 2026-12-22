@@ -543,5 +543,20 @@
   "channel": "gmail",
   "gmail_id": "1a29c17eed349bf2",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-22_pm",
+  "slot": "2026-12-22T18:00:00+05:00",
+  "file": "media/2026-12-22_pm.mp4",
+  "mood": "hope",
+  "topic": "reality / self-respect",
+  "scene": "city",
+  "label": "IZZAT",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Izzat | Roman Urdu shayari — sab ko khush rakhte rakhte khud ko mat bhoolo, apni qadar karna seekho.\nUs dost ko bhejo jo sab ke liye jeeta hai 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #selfrespect #motivationalquotes #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]

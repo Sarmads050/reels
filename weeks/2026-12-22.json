@@ -1,1 +1,20 @@
-[{"id": "2026-12-22_am", "scene": "sunset", "label": "KHUD PAR YAQEEN", "line1": "Dusron ko himmat dete ho, khud ko kab doge?", "line2": "Aaj khud se kaho, \"main kar lunga.\" Tum zaroor kar loge.", "mood": "hope", "topic": "hosla / khud par yaqeen"}]
+[
+ {
+  "id": "2026-12-22_am",
+  "scene": "sunset",
+  "label": "KHUD PAR YAQEEN",
+  "line1": "Dusron ko himmat dete ho, khud ko kab doge?",
+  "line2": "Aaj khud se kaho, \"main kar lunga.\" Tum zaroor kar loge.",
+  "mood": "hope",
+  "topic": "hosla / khud par yaqeen"
+ },
+ {
+  "id": "2026-12-22_pm",
+  "scene": "city",
+  "label": "IZZAT",
+  "line1": "Sab ko khush rakhte rakhte, khud kahin kho gaye na?",
+  "line2": "Aaj thoda apne liye jee lo. Tum bhi kisi se kam qeemti nahi.",
+  "mood": "hope",
+  "topic": "reality / self-respect"
+ }
+]
