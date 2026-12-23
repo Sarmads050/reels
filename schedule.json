@@ -497,5 +497,20 @@
   "channel": "gmail",
   "gmail_id": "1a2a13e69e110785",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-23_pm",
+  "slot": "2026-12-23T18:00:00+05:00",
+  "file": "media/2026-12-23_pm.mp4",
+  "mood": "hope",
+  "topic": "sab ke saath acha karo",
+  "scene": "road",
+  "label": "ACHA KARO",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Acha Karo | Roman Urdu shayari — kisi ka haal poochna bhi ek chhoti si naiki hai, aaj kisi ko yeh ehsaas do.\nUs dost ko bhejo jo sab ka khayal rakhta hai 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #kindness #urduquotes #hopequotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
