@@ -1,52 +1,5 @@
 [
  {
-  "id": "2026-12-08_pm",
-  "slot": "2026-12-08T18:00:00+05:00",
-  "file": "media/2026-12-08_pm.mp4",
-  "mood": "sad",
-  "topic": "reality / self-respect",
-  "scene": "mist",
-  "sound": "Rainy Sunday - Nick Gallant (suggested)",
-  "caption": "Izzat | Roman Urdu shayari — rishte bachate bachate apni self respect mat bhoolna, tum bhi qadar ke haqdaar ho.\nJo har baar khud hi jhuk jata hai, usay yeh reel bhej do 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #sadshayari #selfrespect #urduquotes",
-  "approved": true,
-  "posted": false,
-  "permalink": null,
-  "channel": "gmail",
-  "gmail_id": "1a255b3a1aa4f930",
-  "sent_to_owner": true
- },
- {
-  "id": "2026-12-09_am",
-  "slot": "2026-12-09T10:00:00+05:00",
-  "file": "media/2026-12-09_am.mp4",
-  "mood": "hope",
-  "topic": "sabr (achha waqt aayega)",
-  "scene": "sunset",
-  "sound": "Peaceful Piano (suggested, slow)",
-  "caption": "Sabr | Roman Urdu shayari — intezaar lamba ho to bhi himmat mat haro, tumhara acha waqt aane wala hai.\nJo aaj kal intezaar karte karte thak gaya hai, usay yeh reel bhej do 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #sabr #achawaqt #urduquotes",
-  "approved": true,
-  "posted": false,
-  "permalink": null,
-  "channel": "gmail",
-  "sent_to_owner": true,
-  "gmail_id": "1a259224734b0cc1"
- },
- {
-  "slot": "2026-12-09T18:00:00+05:00",
-  "file": "media/2026-12-09_pm.mp4",
-  "mood": "hope",
-  "topic": "sab ke saath acha karo",
-  "scene": "city",
-  "sound": "Peaceful Piano (suggested, slow)",
-  "caption": "Narmi | Roman Urdu shayari — jo sab ka khayal rakhta hai, aaj usse poochho \"tum theek ho?\", kisi ki raat asaan ho jayegi.\nUs dost ko bhejo jo sab ka sahara hai 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #narmi #acha #urduquotes",
-  "approved": true,
-  "posted": false,
-  "permalink": null,
-  "channel": "gmail",
-  "sent_to_owner": true,
-  "gmail_id": "1a25ad9d286a612d"
- },
- {
   "slot": "2026-12-10T10:00:00+05:00",
   "file": "media/2026-12-10_am.mp4",
   "mood": "hope",
@@ -514,5 +467,20 @@
   "channel": "gmail",
   "gmail_id": "1a2a2f42e39a6062",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-24_am",
+  "slot": "2026-12-24T10:00:00+05:00",
+  "file": "media/2026-12-24_am.mp4",
+  "mood": "hope",
+  "topic": "umeed / na-umeed mat ho",
+  "scene": "rain",
+  "label": "NA-UMEED MAT HO",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Na-umeed Mat Ho | Roman Urdu shayari — jab raat ko sab kuch bhaari lage, yaad rakho yeh waqt bhi guzar jayega.\nJise yaad karte ho, usay yeh reel bhej do 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #hopequotes #urduquotes #umeed",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
