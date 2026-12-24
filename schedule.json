@@ -484,5 +484,20 @@
   "channel": "gmail",
   "gmail_id": "1a2a6654a2612b69",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-24_pm",
+  "slot": "2026-12-24T18:00:00+05:00",
+  "file": "media/2026-12-24_pm.mp4",
+  "mood": "hope",
+  "topic": "dosti",
+  "scene": "sunset",
+  "label": "DOSTI",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Dosti | Roman Urdu shayari — jab sab chale jayein, jo saath rahe wahi sacha dost hota hai, aaj usay yeh ehsaas dilao.\nUs dost ko bhejo jo har haal mein tumhare saath raha 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #dosti #urduquotes #hopequotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]

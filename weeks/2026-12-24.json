@@ -7,5 +7,14 @@
   "line2": "Haan hoga. Bas aaj ka din nikaal lo, tum akele nahi ho.",
   "mood": "hope",
   "topic": "umeed / na-umeed mat ho"
+ },
+ {
+  "id": "2026-12-24_pm",
+  "scene": "sunset",
+  "label": "DOSTI",
+  "line1": "Jab sab chale gaye, jo ruka raha, woh dost hai na?",
+  "line2": "Aaj usay bata do, tum meri zindagi mein kitne khaas ho.",
+  "mood": "hope",
+  "topic": "dosti"
  }
 ]
