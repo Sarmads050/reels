@@ -518,5 +518,20 @@
   "channel": "gmail",
   "gmail_id": "1a2ab8b67570baec",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-25_pm",
+  "slot": "2026-12-25T18:00:00+05:00",
+  "file": "media/2026-12-25_pm.mp4",
+  "mood": "hope",
+  "topic": "hosla / himmat",
+  "scene": "sunrise",
+  "label": "HIMMAT",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Himmat | Roman Urdu shayari — jab dil haar maanne lage, tab ek din aur nikaalne ki himmat.\nUs dost ko bhejo jo aaj thaka hua hai 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #himmat #motivationalquotes #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
