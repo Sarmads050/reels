@@ -501,5 +501,20 @@
   "channel": "gmail",
   "gmail_id": "1a2a81b8f0b114cc",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-25_am",
+  "slot": "2026-12-25T10:00:00+05:00",
+  "file": "media/2026-12-25_am.mp4",
+  "mood": "spiritual",
+  "topic": "Juma dua",
+  "scene": "mist",
+  "label": "JUMA DUA",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Juma Dua | Roman Urdu shayari — thak kar bhi roz uthne walon ke liye ek chhoti si Juma ki dua.\nJise yaad karte ho, usay yeh reel bhej do 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #jumamubarak #urduquotes #dua",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
