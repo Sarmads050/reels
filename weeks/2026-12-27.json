@@ -1,1 +1,20 @@
-[{"id":"2026-12-27_am","scene":"city","label":"HIMMAT","line1":"Kisi ne tareef nahi ki, phir bhi mehnat jaari rakhi?","line2":"Yahi asli himmat hai. Tumhari mehnat zaya nahi jaati.","mood":"hope","topic":"hosla / himmat"}]
+[
+ {
+  "id": "2026-12-27_am",
+  "scene": "city",
+  "label": "HIMMAT",
+  "line1": "Kisi ne tareef nahi ki, phir bhi mehnat jaari rakhi?",
+  "line2": "Yahi asli himmat hai. Tumhari mehnat zaya nahi jaati.",
+  "mood": "hope",
+  "topic": "hosla / himmat"
+ },
+ {
+  "id": "2026-12-27_pm",
+  "scene": "sunrise",
+  "label": "NARMI",
+  "line1": "Jo aaj tumse rukha bola, shayad woh bhi thaka tha.",
+  "line2": "Narmi se jawab do. Kisi ka bhaari din halka ho jayega.",
+  "mood": "hope",
+  "topic": "sab ke saath acha karo"
+ }
+]

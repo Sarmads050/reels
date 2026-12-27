@@ -490,5 +490,21 @@
   "channel": "gmail",
   "sent_to_owner": true,
   "gmail_id": "1a2b5d8659a312cc"
+ },
+ {
+  "slot": "2026-12-27T18:00:00+05:00",
+  "file": "media/2026-12-27_pm.mp4",
+  "mood": "hope",
+  "topic": "sab ke saath acha karo",
+  "scene": "sunrise",
+  "label": "NARMI",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Narmi | Roman Urdu shayari — kisi ke rukhe lehje ke peeche chhupi thakan ko samajhne ki baat.\nUs dost ko bhejo jo sab ke saath narmi se pesh aata hai 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #kindness #urduquotes #positivevibes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail",
+  "sent_to_owner": false,
+  "gmail_id": null
  }
 ]
