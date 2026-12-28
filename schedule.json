@@ -1,39 +1,5 @@
 [
  {
-  "id": "2026-12-13_am",
-  "slot": "2026-12-13T10:00:00+05:00",
-  "file": "media/2026-12-13_am.mp4",
-  "mood": "hope",
-  "topic": "hosla / himmat",
-  "scene": "city",
-  "label": "HOSLA",
-  "sound": "Kho Gaye Hum Kahan (slowed) - Prateek Kuhad (suggested, slow)",
-  "caption": "Hosla | Roman Urdu shayari — jo sab ke liye mazboot bante bante andar se thak gaye hain, unke liye: thakna kamzori nahi, bas thoda ruk kar saans lo.\nUs dost ko bhejo jo sab ka sahara hai aur khud thak gaya hai 💪\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #hosla #himmat #urduquotes",
-  "approved": true,
-  "posted": false,
-  "permalink": null,
-  "channel": "gmail",
-  "gmail_id": "1a26dbe59f162c03",
-  "sent_to_owner": true
- },
- {
-  "id": "2026-12-13_pm",
-  "slot": "2026-12-13T18:00:00+05:00",
-  "file": "media/2026-12-13_pm.mp4",
-  "mood": "hope",
-  "topic": "sab ke saath acha karo",
-  "scene": "rain",
-  "label": "NEKI",
-  "sound": "Tum Se Hi (slow acoustic / unplugged) - soft Hindi indie (suggested, slow)",
-  "caption": "Neki | Roman Urdu shayari — thake hue chehre ke peeche bhi ek dil hota hai, ek narm lafz bohat kuch badal deta hai.\nJise yaad karte ho, usay yeh reel bhej do 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #urduquotes #kindness #neki",
-  "approved": true,
-  "posted": false,
-  "permalink": null,
-  "channel": "gmail",
-  "gmail_id": "1a26f749c14431bb",
-  "sent_to_owner": true
- },
- {
   "id": "2026-12-14_am",
   "slot": "2026-12-14T10:00:00+05:00",
   "file": "media/2026-12-14_am.mp4",
@@ -520,6 +486,8 @@
   "approved": true,
   "posted": false,
   "permalink": null,
-  "channel": "gmail"
+  "channel": "gmail",
+  "gmail_id": "1a2bafdbb70cbc3f",
+  "sent_to_owner": true
  }
 ]
