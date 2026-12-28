@@ -506,5 +506,20 @@
   "channel": "gmail",
   "sent_to_owner": true,
   "gmail_id": "1a2b78dcd0024e27"
+ },
+ {
+  "id": "2026-12-28_am",
+  "slot": "2026-12-28T10:00:00+05:00",
+  "file": "media/2026-12-28_am.mp4",
+  "mood": "hope",
+  "topic": "umeed (mushkil guzar jayegi)",
+  "scene": "mist",
+  "label": "UMEED",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Umeed | Roman Urdu shayari — jab mushkil lambi lage, tab bhi woh guzar rahi hoti hai.\nJise yaad karte ho, usay yeh reel bhej do 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #umeed #motivationalquotes #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
