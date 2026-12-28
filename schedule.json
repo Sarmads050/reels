@@ -489,5 +489,20 @@
   "channel": "gmail",
   "gmail_id": "1a2bafdbb70cbc3f",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-28_pm",
+  "slot": "2026-12-28T18:00:00+05:00",
+  "file": "media/2026-12-28_pm.mp4",
+  "mood": "romantic",
+  "topic": "mohabbat",
+  "scene": "sunset",
+  "label": "MOHABBAT",
+  "sound": "Slow acoustic guitar/piano instrumental (suggested, slow)",
+  "caption": "Mohabbat | Roman Urdu shayari — sachcha pyaar chhoti fikar mein dikhta hai, jaise \"khana khaya?\".\nJise yaad karte ho, usay yeh reel bhej do 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #mohabbat #loveshayari #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
