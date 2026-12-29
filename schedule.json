@@ -523,5 +523,20 @@
   "channel": "gmail",
   "gmail_id": "1a2c024fe52ed886",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-29_pm",
+  "slot": "2026-12-29T18:00:00+05:00",
+  "file": "media/2026-12-29_pm.mp4",
+  "mood": "sad",
+  "topic": "reality / self-respect",
+  "scene": "city",
+  "label": "REALITY",
+  "sound": "Slow piano/acoustic instrumental (suggested, slow)",
+  "caption": "Reality | Roman Urdu shayari — jahan sirf zarurat par yaad kiya jaye, wahan apni qadar kam mat karo.\nUs dost ko bhejo jo yeh samjhega\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #sadshayari #romanurdu #selfrespect #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
