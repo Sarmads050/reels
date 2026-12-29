@@ -506,5 +506,20 @@
   "channel": "gmail",
   "gmail_id": "1a2bcb40b8d89cb0",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-29_am",
+  "slot": "2026-12-29T10:00:00+05:00",
+  "file": "media/2026-12-29_am.mp4",
+  "mood": "hope",
+  "topic": "hosla / khud par yaqeen",
+  "scene": "road",
+  "label": "HOSLA",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Hosla | Roman Urdu shayari — jab sab keh dein \"nahi hoga\", tab bhi koshish jaari rakhna.\nUs dost ko bhejo jo yeh samjhega\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #hosla #motivationalquotes #urduquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
