@@ -557,5 +557,20 @@
   "channel": "gmail",
   "gmail_id": "1a2c54bfe5172230",
   "sent_to_owner": true
+ },
+ {
+  "id": "2026-12-30_pm",
+  "slot": "2026-12-30T18:00:00+05:00",
+  "file": "media/2026-12-30_pm.mp4",
+  "mood": "hope",
+  "topic": "sab ke saath acha karo",
+  "scene": "mist",
+  "label": "NAIKI",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Naiki | Roman Urdu shayari — jo hanstay hain unke dil ka bojh bhi kabhi narm lafzon se halka hota hai.\nUs dost ko bhejo jo yeh samjhega 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #urduquotes #kindness #motivationalquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]

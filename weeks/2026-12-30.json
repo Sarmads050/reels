@@ -1,1 +1,20 @@
-[{"id":"2026-12-30_am","scene":"sunrise","label":"SABR","line1":"Raat ko neend nahi aati, bas sochte rehte ho na?","line2":"Sabr rakho. Subah zaroor aayegi, aur acha waqt bhi.","mood":"spiritual","topic":"sabr (achha waqt aayega)"}]
+[
+ {
+  "id": "2026-12-30_am",
+  "scene": "sunrise",
+  "label": "SABR",
+  "line1": "Raat ko neend nahi aati, bas sochte rehte ho na?",
+  "line2": "Sabr rakho. Subah zaroor aayegi, aur acha waqt bhi.",
+  "mood": "spiritual",
+  "topic": "sabr (achha waqt aayega)"
+ },
+ {
+  "id": "2026-12-30_pm",
+  "scene": "mist",
+  "label": "NAIKI",
+  "line1": "Har muskurahat ke peeche, ek thaka dil hota hai.",
+  "line2": "Aaj kisi se narmi se baat karo, shayad usay wahi chahiye.",
+  "mood": "hope",
+  "topic": "sab ke saath acha karo"
+ }
+]
