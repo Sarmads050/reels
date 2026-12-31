@@ -7,5 +7,14 @@
   "line2": "Phir bhi aaj uth gaye ho. Yahi umeed hai, acha waqt bhi aayega.",
   "mood": "hope",
   "topic": "umeed / na-umeed mat ho"
+ },
+ {
+  "id": "2026-12-31_pm",
+  "scene": "sunset",
+  "label": "MAA",
+  "line1": "Maa ne apni thakan kabhi nahi bataayi,",
+  "line2": "Aaj ek baar poochh lo, \"maa, aap theek ho?\"",
+  "mood": "hope",
+  "topic": "maa / family (odd ISO week)"
  }
 ]
