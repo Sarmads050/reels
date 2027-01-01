@@ -7,5 +7,14 @@
   "line2": "usay aaj sukoon aur koi apna de. Ameen.",
   "mood": "spiritual",
   "topic": "Juma dua"
+ },
+ {
+  "id": "2027-01-01_pm",
+  "scene": "sunrise",
+  "label": "HIMMAT",
+  "line1": "Naya saal aaya, par dar purana hi hai na?",
+  "line2": "Dar ke saath hi chalo. Tum kar loge.",
+  "mood": "hope",
+  "topic": "hosla / himmat"
  }
 ]
