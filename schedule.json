@@ -1,39 +1,5 @@
 [
  {
-  "id": "2026-12-18_am",
-  "slot": "2026-12-18T10:00:00+05:00",
-  "file": "media/2026-12-18_am.mp4",
-  "mood": "spiritual",
-  "topic": "Juma dua",
-  "scene": "sunrise",
-  "label": "JUMA DUA",
-  "sound": "Prayers - Dhruv Goel (suggested, slow)",
-  "caption": "Juma Dua | Roman Urdu shayari — jo ghar ka bojh chup chap uthate hain, aaj Juma ke din un ke thake dil ke sukoon ke liye ek dua.\nJo sab ke liye mazboot bana rehta hai, usay yeh reel bhej do 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #jumadua #jumamubarak #urduquotes",
-  "approved": true,
-  "posted": false,
-  "permalink": null,
-  "channel": "gmail",
-  "gmail_id": "1a2877f1a0d84627",
-  "sent_to_owner": true
- },
- {
-  "id": "2026-12-18_pm",
-  "slot": "2026-12-18T18:00:00+05:00",
-  "file": "media/2026-12-18_pm.mp4",
-  "mood": "hope",
-  "topic": "hosla / himmat",
-  "scene": "rain",
-  "label": "HOSLA",
-  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
-  "caption": "Hosla | Roman Urdu shayari — haar maanne ka dil kare, phir bhi uth jana hi asli himmat hai, kal ka din halka hoga.\nUs dost ko bhejo jo aaj bhi himmat kar ke utha hai 🤍\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #hosla #motivationalquotes #urduquotes",
-  "approved": true,
-  "posted": false,
-  "permalink": null,
-  "channel": "gmail",
-  "gmail_id": "1a289345fecee4f1",
-  "sent_to_owner": true
- },
- {
   "id": "2026-12-19_am",
   "slot": "2026-12-19T10:00:00+05:00",
   "file": "media/2026-12-19_am.mp4",
@@ -506,5 +472,20 @@
   "channel": "gmail",
   "gmail_id": "1a2d14e67d86ed1d",
   "sent_to_owner": true
+ },
+ {
+  "id": "2027-01-02_am",
+  "slot": "2027-01-02T10:00:00+05:00",
+  "file": "media/2027-01-02_am.mp4",
+  "mood": "hope",
+  "topic": "umeed (acha waqt aayega)",
+  "scene": "mist",
+  "label": "UMEED",
+  "sound": "Slow acoustic/piano instrumental (suggested, slow)",
+  "caption": "Umeed | Roman Urdu shayari — thake hue dil ke liye ek chhoti si tasalli: acha waqt zaroor aayega.\nJise yaad karte ho, usay yeh reel bhej do 💌\n\nRoz aisi lines ke liye follow karein @quotations_and_quotes\n\n#urdushayari #romanurdu #umeed #urduquotes #motivationalquotes",
+  "approved": true,
+  "posted": false,
+  "permalink": null,
+  "channel": "gmail"
  }
 ]
