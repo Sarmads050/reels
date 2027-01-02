@@ -7,5 +7,14 @@
   "line2": "Thoda ruk jana theek hai. Acha waqt aayega, tum akele nahi ho.",
   "mood": "hope",
   "topic": "umeed (acha waqt aayega)"
+ },
+ {
+  "id": "2027-01-02_pm",
+  "scene": "rain",
+  "label": "TANHAI",
+  "line1": "Bheed mein bhi akele lagte ho na?",
+  "line2": "Main samajhta hoon. Yeh akelapan hamesha nahi rahega.",
+  "mood": "sad",
+  "topic": "tanhai / deep (ending with hope)"
  }
 ]
